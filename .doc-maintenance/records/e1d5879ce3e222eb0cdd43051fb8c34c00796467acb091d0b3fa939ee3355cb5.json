@@ -1,0 +1,20 @@
+{
+  "algorithm_version": 1,
+  "approval_ref": null,
+  "context_fingerprint": "sha256:df9d93c8d387047d05195f56be64c617d5d381ab71c4fac97aea03e8f21c10eb",
+  "decision": "NO_CHANGE",
+  "document": "src/README.md",
+  "document_fingerprint": "sha256:9cfdd1f890fc47213027b07ddcc513e9d8ca9d863a080dc6384fe170529a5480",
+  "evidence": [
+    "src/README.md",
+    "src/main/index.ts",
+    "src/preload/index.ts",
+    "src/renderer/src/main.tsx",
+    "src/shared/menuCommands.ts"
+  ],
+  "plan_id": "sha256:25b0dddea7f8bc35c667824db8694c2ffb42508e29ff5eba72b8d855b20056f8",
+  "policy_fingerprint": "sha256:1a5debed4428818aadc6f4e814180e2e12a6a129eee2c29388f778d8c6a76eab",
+  "reason": "主进程、预加载、渲染端和共享菜单类型仍由原有四个目录提供。目录索引与各入口的职责及链接均一致。",
+  "schema_version": 1,
+  "source_fingerprint": "sha256:c6f1b485ac2e1e11a67f7993d828182d3c2e9e4340321a4a143fff4950fd5ee3"
+}

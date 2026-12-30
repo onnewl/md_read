@@ -13,7 +13,7 @@
 
 ## Invariants
 
-- `Window.mdApi` 的类型声明与 preload 通过 `contextBridge.exposeInMainWorld` 提供的实现保持一致。菜单通知使用共享的 `MenuCommand` 字符串联合类型。[global.d.ts](./global.d.ts) [preload/index.ts](../../../preload/index.ts) [menuCommands.ts](../../../shared/menuCommands.ts)
+- `Window.mdApi` 的类型声明与 preload 通过 `contextBridge.exposeInMainWorld` 提供的实现保持一致。菜单通知使用共享的 `MenuCommand` 字符串联合类型。`MarkdownFilePayload` 在主进程、预加载和渲染声明中分别定义，字段变化需要三处同步。[global.d.ts](./global.d.ts) [preload/index.ts](../../../preload/index.ts) [main/index.ts](../../../main/index.ts) [menuCommands.ts](../../../shared/menuCommands.ts)
 - 启动参数中没有文件、用户取消文件选择或选择结果为空时，相应的打开方法返回 `null`。读取和保存要求 `.md` 或 `.markdown` 扩展名，扩展名不合规或文件读写失败时 Promise 会拒绝。[main/index.ts](../../../main/index.ts)
 - 事件订阅只把文件路径或菜单命令传给回调，取消订阅时移除该次注册的监听器。[preload/index.ts](../../../preload/index.ts)
 

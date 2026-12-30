@@ -1,0 +1,23 @@
+schema_version = 1
+
+[discovery]
+# Set roots for the code you intend to cover, for example ["src", "packages"].
+roots = ["src"]
+document_names = ["README.md", "readme.md"]
+include_root_document = true
+exclude = ["**/node_modules/**", "**/dist/**", "**/vendor/**", "**/__pycache__/**"]
+# Example: ["src/*", "packages/*"]
+required_module_globs = []
+
+[maintenance]
+propagate_to_parents = true
+
+[protection]
+# Example: ["docs/designs/**", "docs/security/**"]
+paths = []
+
+# [[mapping]]
+# document = "src/auth/README.md"
+# source_globs = ["src/auth/**", "config/auth.toml"]
+# related_documents = ["src/storage/README.md"]
+# constraint_documents = ["docs/security/isolation.md"]

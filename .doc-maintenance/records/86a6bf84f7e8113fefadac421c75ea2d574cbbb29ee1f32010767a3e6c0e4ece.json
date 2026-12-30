@@ -1,0 +1,17 @@
+{
+  "algorithm_version": 1,
+  "approval_ref": null,
+  "context_fingerprint": "sha256:a2df9bb2b96eb1e8316651208400efe04a24b311b463567b8b1d2b075ec5d346",
+  "decision": "UPDATED",
+  "document": "src/renderer/src/utils/README.md",
+  "document_fingerprint": "sha256:e3378928a8127be7b9c7f3678ffd3f1789f1a7a1c7788b659df0caef3e0ab3b9",
+  "evidence": [
+    "src/renderer/src/utils/README.md",
+    "src/renderer/src/utils/viewPosition.ts"
+  ],
+  "plan_id": "sha256:25b0dddea7f8bc35c667824db8694c2ffb42508e29ff5eba72b8d855b20056f8",
+  "policy_fingerprint": "sha256:651aa26905d1c1ad945299adc9670878fe4a69a48183b806956691f83f74c377",
+  "reason": "定位函数按目标顶部减去 12 像素计算滚动位置并限制下界为零。说明已补充文末会受到实际可滚动距离限制。",
+  "schema_version": 1,
+  "source_fingerprint": "sha256:5d693b13913ef73b5036bcd743399d08ce403c8e0d10f1589627c84e518a1007"
+}

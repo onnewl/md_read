@@ -4,31 +4,37 @@
 
 ## 基础命令
 
-使用 Node.js 24 和 pnpm 10。首次运行 `pnpm dev` 或 `pnpm preview` 时会按需下载锁定版本的 Electron 二进制文件。
+使用 Node.js 24（至少 24.15.0，满足锁定的 node-gyp 要求）和 pnpm 10。首次运行 `pnpm dev` 或 `pnpm preview` 时会按需下载锁定版本的 Electron 二进制文件。
 
 ```bash
-pnpm install
+pnpm install --frozen-lockfile
 pnpm build
 ```
+
+依赖版本变更后，运行 `pnpm audit` 和 `pnpm audit --prod` 分别核对完整依赖树和生产依赖。再执行 `pnpm license:check`，确认 [随包许可证清单](./THIRD_PARTY_LICENSES.md) 已更新。该命令使用 pnpm 读取已安装的生产依赖，同名包的不同版本分别列出。`MIT*` 表示根据包内许可证文件识别出 MIT 许可。
+
+升级打包工具时，复核 [工作区配置](./pnpm-workspace.yaml) 中限定上游版本的覆盖规则。app-builder-lib 使用 tar 的文件接口，node-gyp 使用流式解包，两者需要分别验证。升级 Electron 后，重新生成绿色版并核对目录中的 `version` 与 [锁文件](./pnpm-lock.yaml) 的 Electron 版本一致。
 
 ## 按平台打包
 
 ```bash
 # 当前平台默认打包
-pnpm dist
+pnpm dist --publish never
 
 # macOS: dmg + zip，支持 x64 / arm64
-pnpm dist:mac
+pnpm dist:mac --publish never
 
 # Windows: nsis 安装包 + portable，支持 x64
-pnpm dist:win
+pnpm dist:win --publish never
 
 # Linux: AppImage + deb，支持 x64
-pnpm dist:linux
+pnpm dist:linux --publish never
 
 # 一次性请求三个平台目标
-pnpm dist:all
+pnpm dist:all --publish never
 ```
+
+仅生成本地产物时传入 `--publish never`，显式关闭 electron-builder 的发布行为。
 
 每次修改 `package.json` 的 `version` 后，新产物会进入对应版本目录，例如 `release/0.1.4/`、`release/0.1.5/`，避免不同版本安装包混在一起。
 

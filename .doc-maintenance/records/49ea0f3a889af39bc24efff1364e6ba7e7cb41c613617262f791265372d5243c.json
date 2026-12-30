@@ -1,0 +1,20 @@
+{
+  "algorithm_version": 1,
+  "approval_ref": null,
+  "context_fingerprint": "sha256:9d024fe8f5066de50dad112f4f6e5f301a03a62a1eb3d6f166227f6611323f69",
+  "decision": "UPDATED",
+  "document": "src/renderer/src/components/README.md",
+  "document_fingerprint": "sha256:604ebf37edb3e41a583d8c8a43e66bb1b681f7646969a494edb14216171c6cfc",
+  "evidence": [
+    "src/renderer/src/components/CodeBlock.tsx",
+    "src/renderer/src/components/MermaidBlock.tsx",
+    "src/renderer/src/components/README.md",
+    "src/renderer/src/components/SourceEditor.tsx",
+    "src/renderer/src/components/SplitDivider.tsx"
+  ],
+  "plan_id": "sha256:25b0dddea7f8bc35c667824db8694c2ffb42508e29ff5eba72b8d855b20056f8",
+  "policy_fingerprint": "sha256:cec007eb0083b5ca8b3253fe5caf4760e2823f9e0d9702d3553fed423474b5e6",
+  "reason": "中线限制预览宽度为 25% 至 75%，卸载时清除比例。说明同步了源码位置回调的可选性、高亮异常时转义文本及图表依据 SVG 宽度展示的行为。",
+  "schema_version": 1,
+  "source_fingerprint": "sha256:71d3a148996d0062c5cdc1b260a185a8663c1489a14d37467f23718631505f22"
+}

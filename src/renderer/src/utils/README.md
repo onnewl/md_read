@@ -22,7 +22,7 @@
 
 - `parseMarkdownDocument` 在返回的新语法树上写入标题的 `data.hProperties.id`，`remarkParsedDocument` 设置预览处理器的 `parser`。[markdownOutline.ts](./markdownOutline.ts)
 - 高亮函数维护模块内共享的命中列表，并在浏览器支持时修改 `CSS.highlights` 中的 `markdown-search-results` 和 `markdown-search-current`。搜索匹配通过 DOM `Range` 记录，保留 React 管理的正文节点。`scrollToSearchMatch` 平滑滚动正文，命中代码块时还可横向滚动代码容器。[searchHighlight.ts](./searchHighlight.ts) [useSearchHighlight.ts](../hooks/useSearchHighlight.ts)
-- `scrollPreviewToSourceOffset` 直接设置预览容器的 `scrollTop`，在定位成功时为目标节点留出 12 像素的顶部间距，滚动值下限为 0。[viewPosition.ts](./viewPosition.ts)
+- `scrollPreviewToSourceOffset` 直接设置预览容器的 `scrollTop`，目标顶部间距为 12 像素。滚动值受实际可滚动范围限制，在文末找到目标也可能只滚到上限。[viewPosition.ts](./viewPosition.ts)
 
 ## Verification
 

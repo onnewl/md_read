@@ -1,5 +1,39 @@
 # 更新日志
 
+## 0.1.38
+
+更新时间：2026-12-30 11:13:49
+
+### 修改
+
+- Electron 升至 45.8.3，更新 CodeMirror 6 系列、Lezer 高亮、highlight.js 和 KaTeX。
+- `pnpm license:check` 改用 pnpm 的生产依赖清单生成随包许可证列表，保留现有命令和文件名。
+
+### 修复
+
+- 更新预览依赖 parse5、DOMPurify 和 es-toolkit，修复旧锁文件命中的安全公告。
+- 更新打包工具使用的 cross-spawn、tar、minimatch、semver 和 http-cache-semantics。通过兼容 tar 8 的 node-gyp 处理原生模块构建。
+
+### 删除
+
+- 移除旧许可证工具 license-checker-rseidelsohn 及其独占的依赖，避免继续引入 tar 7。
+
+## 0.1.37
+
+更新时间：2026-11-26 10:39:00
+
+### 修改
+
+- 在 `AGENTS.md` 中加入 EGM 文档维护要求，明确随实现同步更新相关文档。
+
+### 修复
+
+- 同步项目蓝图、模块说明和打包文档，补齐分栏默认值、目录联动、搜索更新、窗口关闭和拖放的实际行为。
+
+### 删除
+
+- 无。
+
 ## 0.1.36
 
 更新时间：2026-11-25 14:37:15

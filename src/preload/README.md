@@ -7,7 +7,7 @@
 ## Interface
 
 - `openStartupMarkdownFile()` 和 `openMarkdownFile()` 分别请求启动文件及原生对话框选中的文件，返回文件载荷或 `null` 的 Promise。`readMarkdownFile(filePath)` 和 `saveMarkdownFile(filePath, content)` 分别请求读取或保存后回读。四个调用共享 `MarkdownFilePayload`，包含 `filePath`、`fileName`、`baseDir` 和 `content`。 [MarkdownFilePayload](./index.ts#L4) [文件操作](./index.ts#L24)
-- `resolveAssetUrl(baseDir, src)` 同步转换本地图片地址。`getDroppedFilePath(file)` 同步调用 `webUtils.getPathForFile` 取得拖入文件的本地路径。 [resolveAssetUrl](./index.ts#L30) [getDroppedFilePath](./index.ts#L52)
+- `resolveAssetUrl(baseDir, src)` 同步转换本地图片地址。`getDroppedFilePath(file)` 同步调用 `webUtils.getPathForFile` 取得拖入文件的本地路径。没有磁盘文件对应的 `File` 可返回空字符串，由工作区按 Markdown 路径规则拒绝。 [resolveAssetUrl](./index.ts#L30) [getDroppedFilePath](./index.ts#L52) [拖放处理](../renderer/src/App.tsx)
 - `openExternal(url)` 和 `openContainingFolder(filePath)` 分别请求主进程调用系统应用打开链接或文档所在目录，均返回 `Promise<void>`。 [系统操作](./index.ts#L46)
 - `showStartupWindow()` 发送首屏就绪通知，实际显示时机由主进程决定。`setHasUnsavedChanges(hasUnsavedChanges)` 向主进程报告工作区是否有未保存的修改。 [窗口通知](./index.ts#L49) [showWhenReady](../main/index.ts#L522)
 - `onExternalFileOpen(callback)` 从 `markdown:open-external-file` 接收文件路径。`onMenuCommand(callback)` 从 `app:menu-command` 接收 `MenuCommand`。两者均返回用于注销本次订阅的函数。 [onExternalFileOpen](./index.ts#L53) [onMenuCommand](./index.ts#L61) [MenuCommand](../shared/menuCommands.ts#L5)

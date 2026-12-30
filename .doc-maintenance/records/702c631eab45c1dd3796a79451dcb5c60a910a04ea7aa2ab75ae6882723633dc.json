@@ -1,0 +1,17 @@
+{
+  "algorithm_version": 1,
+  "approval_ref": null,
+  "context_fingerprint": "sha256:73d9499fbf14d9d78746d9f1898e1813a49ace46590ec1281ba782e847ec7354",
+  "decision": "UPDATED",
+  "document": "src/preload/README.md",
+  "document_fingerprint": "sha256:09600aa87b2e61f4aa9485dd94c22b4512c4613dfe707547b1aff2fa0a76a644",
+  "evidence": [
+    "src/preload/README.md",
+    "src/preload/index.ts"
+  ],
+  "plan_id": "sha256:25b0dddea7f8bc35c667824db8694c2ffb42508e29ff5eba72b8d855b20056f8",
+  "policy_fingerprint": "sha256:5121457d963807b5e3b2c0dc4ceaf08705323eced33cc5fb7af6b0c6ccfec95b",
+  "reason": "拖放桥接直接返回 webUtils.getPathForFile 的结果，文档已补充无对应磁盘文件时可能收到空字符串的情况。",
+  "schema_version": 1,
+  "source_fingerprint": "sha256:28258e6b7317cf4403e2c3072696e71417844de4cdb43e6b9fbad982ff9c731a"
+}

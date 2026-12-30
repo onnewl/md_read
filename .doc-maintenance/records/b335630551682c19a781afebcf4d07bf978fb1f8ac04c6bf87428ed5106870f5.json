@@ -1,0 +1,18 @@
+{
+  "algorithm_version": 1,
+  "approval_ref": null,
+  "context_fingerprint": "sha256:517e5ba4042096a0a56a93bb2e290a4c53dc0c3914057e481cdb730eba989727",
+  "decision": "UPDATED",
+  "document": "README.md",
+  "document_fingerprint": "sha256:21140cda897236e766978504d0d1e0ce902fe9f688b75a143fe082110dfeaf87",
+  "evidence": [
+    "README.md",
+    "src/renderer/src/App.tsx",
+    "src/renderer/src/components/SplitDivider.tsx"
+  ],
+  "plan_id": "sha256:25b0dddea7f8bc35c667824db8694c2ffb42508e29ff5eba72b8d855b20056f8",
+  "policy_fingerprint": "sha256:bf551cd7c54fe834c5347873f5a877f412732db70b699bc14076e94a0b0d7a76",
+  "reason": "工作区启动时默认预览并使用 100% 缩放，退出分栏会清除列宽。项目蓝图已写明这些默认值，并补充依赖核对及分栏验证步骤。",
+  "schema_version": 1,
+  "source_fingerprint": "sha256:c6f1b485ac2e1e11a67f7993d828182d3c2e9e4340321a4a143fff4950fd5ee3"
+}

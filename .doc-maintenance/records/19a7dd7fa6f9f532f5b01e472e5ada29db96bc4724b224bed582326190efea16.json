@@ -1,0 +1,19 @@
+{
+  "algorithm_version": 1,
+  "approval_ref": null,
+  "context_fingerprint": "sha256:f4805281dd4787e0ed3df84b54d53a568e096b1ec40f7027941bf22ca0689a8f",
+  "decision": "NO_CHANGE",
+  "document": "src/renderer/README.md",
+  "document_fingerprint": "sha256:ae19e851c1aad17cab84683b32f2b3ea72d17c31fbe6b1754b3ee852ee1b1f93",
+  "evidence": [
+    "src/renderer/README.md",
+    "src/renderer/src/App.tsx",
+    "src/renderer/src/README.md",
+    "src/renderer/src/main.tsx"
+  ],
+  "plan_id": "sha256:25b0dddea7f8bc35c667824db8694c2ffb42508e29ff5eba72b8d855b20056f8",
+  "policy_fingerprint": "sha256:074c70925e393b6ad2f5ab94099ee8159bd806b5d27145a1a78e2424cd008e07",
+  "reason": "React 入口仍挂载 App，工作区继续负责预览和编辑，通过预加载接口访问文件。现有说明和下级目录索引仍然准确。",
+  "schema_version": 1,
+  "source_fingerprint": "sha256:3ec152e6856626538a73273d24d5176a468ffb979d4ae2e89750378738b4c436"
+}

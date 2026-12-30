@@ -1,0 +1,19 @@
+{
+  "algorithm_version": 1,
+  "approval_ref": null,
+  "context_fingerprint": "sha256:ac80bc9882431e2b062c4523260c1a77183f310d9e89d0fd901c4df3d3cdcb67",
+  "decision": "UPDATED",
+  "document": "src/renderer/src/README.md",
+  "document_fingerprint": "sha256:e7da98a00002861e4d0cadd7d71a8687d0418addc91cf860556d8f98b634bc6d",
+  "evidence": [
+    "src/renderer/src/App.tsx",
+    "src/renderer/src/README.md",
+    "src/renderer/src/components/SplitDivider.tsx",
+    "src/renderer/src/styles/global.css"
+  ],
+  "plan_id": "sha256:25b0dddea7f8bc35c667824db8694c2ffb42508e29ff5eba72b8d855b20056f8",
+  "policy_fingerprint": "sha256:ef628f5f02455c71af59f50d5bae17cfc71a7d890be3551545c18a358fc7a160",
+  "reason": "核对保存时的草稿快照与返回后回填、拖放首项、未保存状态上报和分栏挂载。更新后的说明标明了等待保存时继续编辑的限制和分栏重置条件。",
+  "schema_version": 1,
+  "source_fingerprint": "sha256:3ec152e6856626538a73273d24d5176a468ffb979d4ae2e89750378738b4c436"
+}

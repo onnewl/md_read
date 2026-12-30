@@ -16,4 +16,9 @@ overrides:
   katex: '$katex'
   # 上游工具仍限制旧主版本，仅覆盖安全公告涉及的版本线。
   'glob@>=9 <14.0.2': '^14.0.6'
-  'minimatch@>=7 <11.0.9': '^11.0.9'
+  'minimatch@>=7 <11.0.10': '^11.0.31'
+  # 打包器只使用 tar 的文件接口。需要流式解包的 node-gyp 通过已适配 tar 8 的新版升级。
+  'app-builder-lib@26.18.1>tar': '^8.2.3'
+  '@electron/rebuild@4.2.1>node-gyp': '^13.2.0'
+  # app-builder-lib 原有的 ~7.7.3 范围无法取得修复版本。
+  'app-builder-lib@26.18.1>semver': '^7.8.6'

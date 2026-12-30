@@ -1,0 +1,17 @@
+{
+  "algorithm_version": 1,
+  "approval_ref": null,
+  "context_fingerprint": "sha256:9246078b3cdec7f1c5348b3da7c11f6fd70b359d7df751bf51f3a2732576d57f",
+  "decision": "UPDATED",
+  "document": "src/shared/README.md",
+  "document_fingerprint": "sha256:6b8484332e570c2ac8b87a4a1d14f5e4fd30ff354a73e5869dc4364709c76543",
+  "evidence": [
+    "src/shared/README.md",
+    "src/shared/menuCommands.ts"
+  ],
+  "plan_id": "sha256:25b0dddea7f8bc35c667824db8694c2ffb42508e29ff5eba72b8d855b20056f8",
+  "policy_fingerprint": "sha256:8f9693552a8696cf0a62dd67cd8eca36cd29ea693df13214b520bd693e55f98b",
+  "reason": "共享类型仍包含十个菜单命令。已核对主进程、预加载和工作区的命令处理入口，说明中的行号链接已更新。",
+  "schema_version": 1,
+  "source_fingerprint": "sha256:f8cc9071fa573e87a8b7ea9689cf0a739b26a3b5ec62bfe071e06473cf4b8894"
+}

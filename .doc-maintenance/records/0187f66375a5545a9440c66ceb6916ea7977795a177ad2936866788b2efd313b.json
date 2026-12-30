@@ -1,0 +1,19 @@
+{
+  "algorithm_version": 1,
+  "approval_ref": null,
+  "context_fingerprint": "sha256:b8e42f3929144d5c92cb2870dcccf5e4762839c0700f8723da12c2c6574f170f",
+  "decision": "UPDATED",
+  "document": "src/renderer/src/hooks/README.md",
+  "document_fingerprint": "sha256:eeb365272259e25eab1f37c4cbd0254f5b63bb6918a061897e8ad8ab8345a639",
+  "evidence": [
+    "src/renderer/src/hooks/README.md",
+    "src/renderer/src/hooks/useCodeMirrorSearch.ts",
+    "src/renderer/src/hooks/useOutline.ts",
+    "src/renderer/src/hooks/useSearchHighlight.ts"
+  ],
+  "plan_id": "sha256:25b0dddea7f8bc35c667824db8694c2ffb42508e29ff5eba72b8d855b20056f8",
+  "policy_fingerprint": "sha256:e3090fab72fd4e604a9b141a23128952e99bbc13947b44bc9fabace344c46bbf",
+  "reason": "核对渲染树变化后重新查找、清理定时器和动画帧及源码搜索的小写转换。文档已补充分栏复用预览搜索和字符位置换算的限制。",
+  "schema_version": 1,
+  "source_fingerprint": "sha256:cdddd6ef4c21714aa1f0c0274cc71bac5f7b6bccfd95f412794edcd581e13684"
+}

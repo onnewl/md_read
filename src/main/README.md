@@ -19,11 +19,12 @@
 - 文件读写先将路径解析为绝对路径，并按不区分大小写的扩展名接受 `.md` 或 `.markdown`。成功读取后登记父目录，保存先写入 UTF-8 再重新读取。 [isMarkdownPath](./index.ts#L46) [readMarkdownFile](./index.ts#L56) [saveMarkdownFile](./index.ts#L82)
 - 图片请求要求 `baseDir` 解析后的路径已被登记，`src` 使用相对路径。剥离 `src` 中的查询串或片段后解析实际路径，扩展名限于 `.png`、`.jpg`、`.jpeg`、`.gif`、`.webp`、`.svg`。 [imageMimeTypes](./index.ts#L21) [registerAssetProtocol](./index.ts#L434)
 - `shell:open-external` 处理器接受 `http://`、`https://`、`mailto:` 和 `tel:`，`shell:open-containing-folder` 处理器仅处理 Markdown 扩展名的路径。 [系统操作 IPC](./index.ts#L652)
-- Windows 打包运行时获取单实例锁，后续启动在应用初始化后复用工作区，窗口不存在时创建。启动时从命令行筛选首个符合 Markdown 扩展名且不以 `-` 开头的参数。 [startApplication](./index.ts#L679)
+- Windows 打包运行时获取单实例锁。后续启动在应用初始化后复用工作区并恢复最小化的窗口，窗口不存在时创建。启动时从命令行筛选首个符合 Markdown 扩展名且不以 `-` 开头的参数。 [startApplication](./index.ts#L679) [工作区激活](./index.ts#L501)
+- 收到 `activate` 时，如果没有任何 `BrowserWindow`，便创建空工作区。所有窗口关闭后执行 `app.quit()`。 [窗口生命周期](./index.ts#L671) [window-all-closed](./index.ts#L723)
 
 ## Side Effects
 
-- 读取、创建或覆盖本地 Markdown 文件，记录成功读取的文件所在目录。响应资源协议时读取本地图片，打开许可证窗口时从应用目录读取 `THIRD_PARTY_NOTICES.md`。 [readMarkdownFile](./index.ts#L56) [saveMarkdownFile](./index.ts#L82) [registerAssetProtocol](./index.ts#L434) [showThirdPartyNoticesWindow](./index.ts#L144)
+- 读取、创建或覆盖本地 Markdown 文件，记录成功读取的文件所在目录。目录登记随主进程保留。响应资源协议时读取本地图片，打开许可证窗口时从应用目录读取 `THIRD_PARTY_NOTICES.md`。 [readMarkdownFile](./index.ts#L56) [saveMarkdownFile](./index.ts#L82) [registerAssetProtocol](./index.ts#L434) [showThirdPartyNoticesWindow](./index.ts#L144)
 - 设置应用菜单，调用原生文件选择框和系统 Shell。工作区的窗口打开处理器把 URL 交给 `shell.openExternal` 并阻止创建新窗口。 [createApplicationMenu](./index.ts#L311) [initializeApplication](./index.ts#L609) [setWindowOpenHandler](./index.ts#L560)
 - 按 `webContents.id` 记录未保存状态。工作区尝试关闭时，如该窗口有未保存的修改，则显示原生确认框。取消时阻止关闭，确认或关闭完成时清理记录。启动失败时显示原生错误框并销毁未就绪的窗口。 [window:set-unsaved-changes](./index.ts#L643) [窗口关闭处理](./index.ts#L565) [failStartup](./index.ts#L536)
 - Windows 打包运行且没有 `user-data-dir` 参数时，创建默认 `userData` 目录下的 `windows-profile`，并将 `userData` 和 `sessionData` 指向它。创建失败或获取单实例锁失败时退出进程。 [startApplication](./index.ts#L679)

@@ -1,0 +1,17 @@
+{
+  "algorithm_version": 1,
+  "approval_ref": null,
+  "context_fingerprint": "sha256:70c003d1649f2e5b307a9d4c3ac8d3e8fdf8fd0c5b9a337b5be2a1f187373de8",
+  "decision": "UPDATED",
+  "document": "src/main/README.md",
+  "document_fingerprint": "sha256:141eaba6bc2ca79e82a620fea2c16be765446c68aed7cb37d2453c9091eeb119",
+  "evidence": [
+    "src/main/README.md",
+    "src/main/index.ts"
+  ],
+  "plan_id": "sha256:25b0dddea7f8bc35c667824db8694c2ffb42508e29ff5eba72b8d855b20056f8",
+  "policy_fingerprint": "sha256:da8e18555e94db9092b7f4934d167bc295914091c9c6fca2c60e8a1985531e08",
+  "reason": "核对窗口激活、退出及本地图片登记。说明已补充恢复最小化窗口、全部窗口关闭后退出，以及已打开文件目录由主进程集合保留的行为。",
+  "schema_version": 1,
+  "source_fingerprint": "sha256:331f3d15111c32cec3a71ff1f2a70c734be71b3884616b669907927dbe360cc2"
+}

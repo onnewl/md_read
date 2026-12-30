@@ -1,0 +1,17 @@
+{
+  "algorithm_version": 1,
+  "approval_ref": null,
+  "context_fingerprint": "sha256:853c1ca738122ceec306c2f8c17bae952d094faeee4d1fb3077bd6bc4a3fbc53",
+  "decision": "UPDATED",
+  "document": "src/renderer/src/types/README.md",
+  "document_fingerprint": "sha256:d7b8b57858e411de08f96206d4aaf52c7265c646ac4ced66cdd8fcb75cfd4970",
+  "evidence": [
+    "src/renderer/src/types/README.md",
+    "src/renderer/src/types/global.d.ts"
+  ],
+  "plan_id": "sha256:25b0dddea7f8bc35c667824db8694c2ffb42508e29ff5eba72b8d855b20056f8",
+  "policy_fingerprint": "sha256:c37bb7addb7aa914cbc3f01c237e260f773c51bf2bbc8103ab235b74ba7e69df",
+  "reason": "核对 MdApi 使用的共享菜单类型和文件载荷的路径、文件名、目录及正文四个字段。文档已说明三处文件载荷定义需要同步。",
+  "schema_version": 1,
+  "source_fingerprint": "sha256:7d8a076a77379e3e6553ef87c489bb205dc552d4beb5976635d3537d1ef764de"
+}

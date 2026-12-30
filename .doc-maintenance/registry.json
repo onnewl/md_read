@@ -1,0 +1,126 @@
+{
+  "documents": [
+    {
+      "constraint_documents": [],
+      "kind": "directory-contract",
+      "parent": null,
+      "path": "README.md",
+      "protected": false,
+      "related_documents": [],
+      "scope": [
+        "src/**"
+      ]
+    },
+    {
+      "constraint_documents": [],
+      "kind": "directory-contract",
+      "parent": "README.md",
+      "path": "src/README.md",
+      "protected": false,
+      "related_documents": [],
+      "scope": [
+        "src/**"
+      ]
+    },
+    {
+      "constraint_documents": [],
+      "kind": "directory-contract",
+      "parent": "src/README.md",
+      "path": "src/main/README.md",
+      "protected": false,
+      "related_documents": [],
+      "scope": [
+        "src/main/**"
+      ]
+    },
+    {
+      "constraint_documents": [],
+      "kind": "directory-contract",
+      "parent": "src/README.md",
+      "path": "src/preload/README.md",
+      "protected": false,
+      "related_documents": [],
+      "scope": [
+        "src/preload/**"
+      ]
+    },
+    {
+      "constraint_documents": [],
+      "kind": "directory-contract",
+      "parent": "src/README.md",
+      "path": "src/renderer/README.md",
+      "protected": false,
+      "related_documents": [],
+      "scope": [
+        "src/renderer/**"
+      ]
+    },
+    {
+      "constraint_documents": [],
+      "kind": "directory-contract",
+      "parent": "src/renderer/README.md",
+      "path": "src/renderer/src/README.md",
+      "protected": false,
+      "related_documents": [],
+      "scope": [
+        "src/renderer/src/**"
+      ]
+    },
+    {
+      "constraint_documents": [],
+      "kind": "directory-contract",
+      "parent": "src/renderer/src/README.md",
+      "path": "src/renderer/src/components/README.md",
+      "protected": false,
+      "related_documents": [],
+      "scope": [
+        "src/renderer/src/components/**"
+      ]
+    },
+    {
+      "constraint_documents": [],
+      "kind": "directory-contract",
+      "parent": "src/renderer/src/README.md",
+      "path": "src/renderer/src/hooks/README.md",
+      "protected": false,
+      "related_documents": [],
+      "scope": [
+        "src/renderer/src/hooks/**"
+      ]
+    },
+    {
+      "constraint_documents": [],
+      "kind": "directory-contract",
+      "parent": "src/renderer/src/README.md",
+      "path": "src/renderer/src/types/README.md",
+      "protected": false,
+      "related_documents": [],
+      "scope": [
+        "src/renderer/src/types/**"
+      ]
+    },
+    {
+      "constraint_documents": [],
+      "kind": "directory-contract",
+      "parent": "src/renderer/src/README.md",
+      "path": "src/renderer/src/utils/README.md",
+      "protected": false,
+      "related_documents": [],
+      "scope": [
+        "src/renderer/src/utils/**"
+      ]
+    },
+    {
+      "constraint_documents": [],
+      "kind": "directory-contract",
+      "parent": "src/README.md",
+      "path": "src/shared/README.md",
+      "protected": false,
+      "related_documents": [],
+      "scope": [
+        "src/shared/**"
+      ]
+    }
+  ],
+  "schema_version": 1
+}
